@@ -1,0 +1,2 @@
+# ESP-IDF configuration file.
+# Generate project-specific settings with: idf.py menuconfig

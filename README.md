@@ -117,17 +117,6 @@ La arquitectura es una propuesta inicial. No crear módulos, asignaciones de pin
 - No confiar únicamente en software para evitar topes mecánicos; revisar límites físicos y protecciones del driver.
 - No presentar el prototipo como dispositivo médico ni utilizarlo para diagnóstico o tratamiento.
 
-## Estado / pendientes
-
-- [ ] Revisar todos los archivos de `Datasheet/` y `Esquemas/`.
-- [ ] Confirmar modelo exacto de ESP32-S3 y configuración ESP-IDF.
-- [ ] Confirmar pin ADC para el SEN0240 y su conexión en la PCB.
-- [ ] Confirmar variante y alimentación de cada Actuonix L8.
-- [ ] Identificar los drivers de motor y sus señales de control.
-- [ ] Documentar direcciones I2C y mapeo de GPIO de U7/U8.
-- [ ] Definir límites, parada segura y estrategia de calibración.
-- [ ] Preparar pruebas unitarias y simulación de EMG/motores.
-
 
 ## Separacion de codigo
 Este repositorio contiene un nuevo enfoque de trabajo, se ha separado en codigo en 3 repositorios, las anteriores verciones del codigo para las anteriores verciones de la protesis:
@@ -140,7 +129,7 @@ los otros proyecto que tenemos es la misma protesis mecanicamente pero no utiliz
 
 
 ## Documentacion 
-La mayor parte de documentacion del este proyecto esta en otro repositorio 
+La mayor parte de documentacion de la asociacion CIMA que no esta relacionada con este proyecto esta en otro repositorio 
 
 **[Documentacion general](https://github.com/CIMA-3D/Documentacion_general.git)**
 

@@ -1,12 +1,12 @@
 # AGENTS.md — Instrucciones para GitHub Copilot
 
-Estas instrucciones se aplican a Copilot Chat, agentes de código y asistentes que trabajen en este repositorio.
+Estas instrucciones se aplican a Copilot Chat o codex, agentes de código y asistentes que trabajen en este repositorio.
 
 ## Prioridad: documentación del proyecto
 
 Antes de proponer o modificar código relacionado con hardware:
 
-1. Inspecciona `README.md` y la estructura actual del repositorio.
+1. Inspecciona `README.md` , `PLANEACION-md` y la estructura actual del repositorio.
 2. Revisa los documentos relevantes de `Datasheet/` y `Esquemas/`.
 3. Busca la referencia exacta del componente y confirma el pinout, alimentación, límites eléctricos y conexiones.
 4. Basa las decisiones de hardware en esos documentos y en el código existente.
@@ -56,7 +56,7 @@ No necesitas leer todos los documentos en cada cambio: consulta los que sean rel
 
 ## Documentación
 
-- Actualiza `README.md` cuando cambie la configuración de compilación, el hardware confirmado, los pines, las dependencias o el procedimiento de pruebas.
+- Actualiza `README.md` y `PLANEACION-md` cuando cambie la configuración de compilación, el hardware confirmado, los pines, las dependencias o el procedimiento de pruebas.
 - Si una decisión depende de un documento, menciona la ruta relativa (por ejemplo, `Esquemas/...` o `Datasheet/...`) en comentarios o documentación.
 - Distingue claramente entre información confirmada, propuesta y pendiente.
 
